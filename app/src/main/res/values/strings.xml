@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DataStoreSample</string>
+    <string name="tv_name">氏名</string>
+    <string name="tv_device">機種</string>
+    <string name="rb_android">Android</string>
+    <string name="rb_iphone">iPhone</string>
+    <string name="rb_windows">Windows</string>
+</resources>
